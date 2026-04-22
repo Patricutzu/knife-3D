@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(claude-api)",
+      "Skill(claude-api:*)",
+      "Bash(ant --version)",
+      "Bash(npm list *)",
+      "Bash(mkdir -p /tmp/agent-create)",
+      "Read(//tmp/**)",
+      "Bash(npm init *)",
+      "Bash(npm install *)",
+      "Bash(node create-agent.mjs)",
+      "Bash(ffmpeg -version)",
+      "Bash(winget --version)",
+      "Bash(where choco *)",
+      "Bash(where scoop *)",
+      "Bash(winget install *)",
+      "Bash(where.exe ffmpeg *)",
+      "Read(//c/Users/patri/AppData/Local/Microsoft/WinGet/**)"
+    ]
+  }
+}
